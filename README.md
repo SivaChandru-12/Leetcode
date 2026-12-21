@@ -7,6 +7,7 @@ My LeetCode solutions in C++
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/SivaChandru-12/Leetcode/tree/master/0001-two-sum) |
+| [0307-range-sum-query-mutable](https://github.com/SivaChandru-12/Leetcode/tree/master/0307-range-sum-query-mutable) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/SivaChandru-12/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3701-compute-alternating-sum](https://github.com/SivaChandru-12/Leetcode/tree/master/3701-compute-alternating-sum) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/SivaChandru-12/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -38,4 +39,24 @@ My LeetCode solutions in C++
 |  |
 | ------- |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/SivaChandru-12/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0307-range-sum-query-mutable](https://github.com/SivaChandru-12/Leetcode/tree/master/0307-range-sum-query-mutable) |
+## Design
+|  |
+| ------- |
+| [0307-range-sum-query-mutable](https://github.com/SivaChandru-12/Leetcode/tree/master/0307-range-sum-query-mutable) |
+## Binary Indexed Tree
+|  |
+| ------- |
+| [0307-range-sum-query-mutable](https://github.com/SivaChandru-12/Leetcode/tree/master/0307-range-sum-query-mutable) |
+## Segment Tree
+|  |
+| ------- |
+| [0307-range-sum-query-mutable](https://github.com/SivaChandru-12/Leetcode/tree/master/0307-range-sum-query-mutable) |
+## Sqrt Decomposition
+|  |
+| ------- |
+| [0307-range-sum-query-mutable](https://github.com/SivaChandru-12/Leetcode/tree/master/0307-range-sum-query-mutable) |
 <!---LeetCode Topics End-->

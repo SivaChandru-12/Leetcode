@@ -15,6 +15,7 @@ My LeetCode solutions in C++
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/SivaChandru-12/Leetcode/tree/master/0001-two-sum) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/SivaChandru-12/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Math
 |  |
 | ------- |
@@ -22,10 +23,12 @@ My LeetCode solutions in C++
 ## Greedy
 |  |
 | ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/SivaChandru-12/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/SivaChandru-12/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Sorting
 |  |
 | ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/SivaChandru-12/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/SivaChandru-12/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Simulation
 |  |
@@ -39,6 +42,7 @@ My LeetCode solutions in C++
 |  |
 | ------- |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/SivaChandru-12/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/SivaChandru-12/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -59,4 +63,8 @@ My LeetCode solutions in C++
 |  |
 | ------- |
 | [0307-range-sum-query-mutable](https://github.com/SivaChandru-12/Leetcode/tree/master/0307-range-sum-query-mutable) |
+## Counting
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/SivaChandru-12/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 <!---LeetCode Topics End-->

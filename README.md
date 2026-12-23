@@ -15,6 +15,7 @@ My LeetCode solutions in C++
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/SivaChandru-12/Leetcode/tree/master/0001-two-sum) |
+| [2262-total-appeal-of-a-string](https://github.com/SivaChandru-12/Leetcode/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/SivaChandru-12/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Math
 |  |
@@ -42,6 +43,7 @@ My LeetCode solutions in C++
 |  |
 | ------- |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/SivaChandru-12/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2262-total-appeal-of-a-string](https://github.com/SivaChandru-12/Leetcode/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/SivaChandru-12/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Divide and Conquer
 |  |
@@ -67,4 +69,8 @@ My LeetCode solutions in C++
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/SivaChandru-12/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Dynamic Programming
+|  |
+| ------- |
+| [2262-total-appeal-of-a-string](https://github.com/SivaChandru-12/Leetcode/tree/master/2262-total-appeal-of-a-string) |
 <!---LeetCode Topics End-->
